@@ -1,0 +1,126 @@
+.header-cont {
+  background: rgb(4, 0, 255);
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hid {
+  display: none;
+}
+
+.icon {
+  width: 400px;
+}
+
+.fire_big {
+  height: 50px;
+}
+
+.fire_small {
+  height: 40px;
+}
+
+.nandhubai-main-photo {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.left {
+  transform: scaleX(-1);
+}
+
+.lion {
+  height: 200px;
+}
+
+.menu_cont {
+  border: 10px groove rgb(255, 0, 0);
+
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgb(4, 0, 255);
+  height: 50px;
+  width: 90%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.menu_item {
+  color: rgb(255, 225, 0);
+  display: flex;
+  align-items: center;
+  text-decoration: underline;
+}
+
+.offer-title {
+  color: red;
+  text-decoration: underline;
+  font-size: 50px;
+}
+
+.offer-model {
+  height: 300px;
+  width: 500px;
+  border: 10px double blue;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.offer-text {
+  text-align: center;
+  color: red;
+  text-decoration: underline;
+  font-size: 20px;
+}
+
+.offer-btn {
+  background: #fbff00;
+  width: 30%;
+  font-weight: bold;
+  color: red;
+}
+
+.gareebo-cont {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  background: #000;
+  width: 500px;
+  height: 300px;
+  color: aqua;
+  text-align: center;
+}
+
+.pradhan-cont {
+  background: red;
+}
+
+.pradhan {
+  width: 50%;
+}
+
+.text-title {
+  text-decoration: underline;
+  color: deeppink;
+}
+
+.text {
+  padding: 0px 50px;
+  font-size: 20px;
+  text-align: justify;
+}
