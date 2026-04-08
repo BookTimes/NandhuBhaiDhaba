@@ -1,0 +1,18 @@
+body {
+  cursor: none;
+}
+#custom-cursor {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  background: url("../assets/diya.png") no-repeat center/contain;
+  pointer-events: none; /* Crucial: allows clicking through image */
+  z-index: 9999;
+  transform: translate(-50%, -50%); /* Centers image on mouse tip */
+}
+
+.bhai-arati {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
